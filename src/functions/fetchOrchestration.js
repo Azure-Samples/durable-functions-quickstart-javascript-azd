@@ -51,7 +51,7 @@ df.app.activity(activityName, {
 app.http('FetchOrchestration_HttpStart', {
     route: 'FetchOrchestration_HttpStart',
     methods: ['GET', 'POST'],
-    authLevel: 'anonymous',
+    authLevel: 'function',
     extraInputs: [df.input.durableClient()],
     handler: async (request, context) => {
         const client = df.getClient(context);
